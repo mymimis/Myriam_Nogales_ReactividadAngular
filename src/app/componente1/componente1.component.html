@@ -1,0 +1,8 @@
+<h1>Componente Principal</h1>
+<button (click)="mostrarHijo = !mostrarHijo">
+  {{ mostrarHijo ? 'Ocultar' : 'Mostrar' }} componente hijo
+</button>
+
+<div [hidden]="!mostrarHijo">
+  <app-componente2></app-componente2>
+</div>
